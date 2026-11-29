@@ -1,0 +1,9 @@
+# Inventory and boundaries
+
+The source tree includes: the Mach-O readers and restricted BR24 resolver; Ghidra fixture exporter; P-code lowering, dispatch and AOT support; a synthetic ARM/Thumb fixture and its Windows/Android test drivers; the MIT guest free-list helper; and the MIT Android document-picker helper. The exact per-file inventory is `SHA256SUMS.txt`.
+
+The extracted free-list is based on `static-recomp/ifuse_heap.h`; the picker and persisted grant check are adapted from `static-recomp/BundleActivity.java`. Both are original project portions, as confirmed by the owner. The document helper was deliberately reduced to the Android API boundary. There is no application Activity, game asset import, original IPA identity, generated translation, or game-specific configuration in this repository.
+
+The project runtime in `objc_startup_runtime.c` and `ifuse_eagl.inc` includes declared touchHLE-derived code covered by MPL 2.0 and is intertwined with guest addresses, generated bindings and game-specific services. These files and other tightly coupled fragments remain in the private tree, with their notices. Their exclusion here does not satisfy or waive any license obligations associated with any separately distributed executable. Apple binaries and their unresolved source/exception attribution are also excluded. Future extraction requires file-level provenance, complete applicable notices and executable/source correspondence, plus independent tests. No MPL-covered code is claimed in this repository.
+
+External tools and licenses are described in `THIRD_PARTY_NOTICES.md`. The synthetic export and parser support only the documented subset; the optional AOT emitter and branch relaxer are present but not covered end-to-end by this validation. The game-specific launcher and runtime cannot be built from this source tree.
