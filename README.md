@@ -1,6 +1,6 @@
-# Static ARMv6 recompiler — local review
+# Static ARMv6 Recompiler
 
-Prototype source for lifting a narrow synthetic ARMv6/Thumb Mach-O object through Ghidra raw P-code to LLVM IR, and compiling that IR ahead of time for Android AArch64. This is a local review repository; publication requires the owner's separate approval. It contains no game, translated game code, APK, assets or third-party binaries.
+Prototype source for lifting a narrow synthetic ARMv6/Thumb Mach-O object through Ghidra raw P-code to LLVM IR, and compiling that IR ahead of time for Android AArch64. This public repository contains the standalone synthetic recompiler prototype. For the project overview and release scope, see [NitroKart3D-Recomp](https://github.com/NoxiousGit/NitroKart3D-Recomp). It contains no game, translated game code, APK, assets or third-party binaries.
 
 ## Contents
 
