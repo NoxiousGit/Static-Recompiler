@@ -1,5 +1,9 @@
 # Static ARMv6 Recompiler
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Noxious-434B56?logo=kofi&logoColor=FF5E5B)](https://ko-fi.com/noxiousdev)
+
+[Français](README.fr.md)
+
 Prototype source for lifting a narrow synthetic ARMv6/Thumb Mach-O object through Ghidra raw P-code to LLVM IR, and compiling that IR ahead of time for Android AArch64. This public repository contains the standalone synthetic recompiler prototype. For the project overview and release scope, see [NitroKart3D-Recomp](https://github.com/NoxiousGit/NitroKart3D-Recomp). It contains no game, translated game code, APK, assets or third-party binaries.
 
 ## Contents
@@ -48,3 +52,7 @@ On Windows, with an Android SDK platform `android.jar`, an NDK r29 and a JDK on 
 ```
 
 This builds and executes a freestanding x64 free-list test and compiles the Android helper against the SDK. It does not run the Android helper on a device. To check only the synthetic cross-compilation without installing Unicorn or rerunning differential tests, pass `-SkipOracle` to `Build-Fixture.ps1`; `Test-Host.ps1` requires the generated oracle and is the differential test.
+
+## Support the project
+
+[Ko-fi donations](https://ko-fi.com/noxiousdev) help fund development and maintenance. Donations are optional. Access to the project is the same for everyone, and donations do not include proprietary content.
